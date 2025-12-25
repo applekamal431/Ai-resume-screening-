@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>AI Resume Screening System</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+
+    <div class="container">
+        <h1>AI Resume Screening & Job Recommendation</h1>
+        <p class="subtitle">
+            Upload your resume and get the best job recommendation instantly
+        </p>
+
+        <form method="POST" enctype="multipart/form-data">
+            <div class="upload-box">
+                <input type="file" name="resume" required>
+            </div>
+
+            <div class="btn-group">
+                <button type="submit" class="btn analyze">Analyze Resume</button>
+                <button type="reset" class="btn clear">Clear</button>
+            </div>
+        </form>
+
+        {% if result %}
+        <div class="result-box">
+            <h2>Job Match Results</h2>
+            <table>
+                <tr>
+                    <th>Job Role</th>
+                    <th>Match Score</th>
+                </tr>
+                {% for job, score in result %}
+                <tr>
+                    <td>{{ job }}</td>
+                    <td>{{ score }}</td>
+                </tr>
+                {% endfor %}
+            </table>
+        </div>
+        {% endif %}
+    </div>
+
+</body>
+</html>

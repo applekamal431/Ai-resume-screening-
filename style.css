@@ -1,0 +1,88 @@
+body {
+    font-family: "Segoe UI", Arial, sans-serif;
+    background: linear-gradient(to right, #1e3c72, #2a5298);
+    margin: 0;
+    padding: 0;
+}
+
+.container {
+    background: white;
+    width: 500px;
+    margin: 60px auto;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.2);
+    text-align: center;
+}
+
+h1 {
+    color: #1e3c72;
+    margin-bottom: 10px;
+}
+
+.subtitle {
+    color: #555;
+    font-size: 14px;
+    margin-bottom: 25px;
+}
+
+.upload-box input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 20px;
+}
+
+.btn-group {
+    display: flex;
+    justify-content: space-between;
+}
+
+.btn {
+    width: 48%;
+    padding: 12px;
+    font-size: 15px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+.analyze {
+    background: #1e88e5;
+    color: white;
+}
+
+.analyze:hover {
+    background: #1565c0;
+}
+
+.clear {
+    background: #e53935;
+    color: white;
+}
+
+.clear:hover {
+    background: #c62828;
+}
+
+.result-box {
+    margin-top: 30px;
+}
+
+.result-box h2 {
+    color: #1e3c72;
+    margin-bottom: 15px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+table th, table td {
+    padding: 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+table th {
+    background: #f5f5f5;
+}
